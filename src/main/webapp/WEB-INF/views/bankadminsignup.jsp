@@ -99,7 +99,7 @@
 <div class="form-container">
     <h1>Admin Signup</h1>
 
-    <form action="${pageContext.request.contextPath}/bank/admin/datasignup" method="post">
+    <form action="${pageContext.request.contextPath}/bank/admin/adminsignup" method="post">
 
         <label>Email:</label>
         <input type="email" name="adminEmail" placeholder="Enter email" required>
