@@ -2,7 +2,7 @@ package com.config;
 
 import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatcherServletInitializer;
 
-public class DispatcherServletConfig extends AbstractAnnotationConfigDispatcherServletInitializer{
+public class DispatcherServletConfig extends AbstractAnnotationConfigDispatcherServletInitializer {
 
 	@Override
 	protected Class<?>[] getRootConfigClasses() {
@@ -11,13 +11,13 @@ public class DispatcherServletConfig extends AbstractAnnotationConfigDispatcherS
 
 	@Override
 	protected Class<?>[] getServletConfigClasses() {
-		Class[] configClass = {Config.class};
+		Class[] configClass = { Config.class };
 		return configClass;
 	}
 
 	@Override
 	protected String[] getServletMappings() {
-		String[] mapping = {"/bank/*"};
+		String[] mapping = { "/bank/*" };
 		return mapping;
 	}
 }
