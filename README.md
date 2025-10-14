@@ -29,10 +29,14 @@ This project provides a **secure, user-friendly online banking platform** that e
 
 ## ⚙️ Tech Stack
 
- **Frontend** : JSP, HTML, CSS 
- **Backend**: Spring MVC, Spring ORM (JPA) 
- **Database**:  MySQL 
- **Server**:  Apache Tomcat 
+ **Frontend:**  
+    JSP, HTML, CSS 
+ **Backend:** 
+    Spring MVC, Spring ORM (JPA) 
+ **Database:**  
+    MySQL 
+ **Server:**  
+    Apache Tomcat 
 
 ---
 
