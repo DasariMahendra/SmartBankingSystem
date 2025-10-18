@@ -22,15 +22,15 @@ import org.springframework.web.servlet.view.InternalResourceViewResolver;
 @EnableWebMvc
 @EnableTransactionManagement
 public class Config {
-	
+
 	@Bean
 	public InternalResourceViewResolver internalResourceViewResolver() {
 		InternalResourceViewResolver internalResourceViewResolver = new InternalResourceViewResolver();
 		internalResourceViewResolver.setPrefix("/WEB-INF/views/");
 		internalResourceViewResolver.setSuffix(".jsp");
-		return internalResourceViewResolver; 
+		return internalResourceViewResolver;
 	}
-	
+
 	@Bean
 	public DataSource getDataSource() {
 		DriverManagerDataSource dataSource = new DriverManagerDataSource();
@@ -40,7 +40,7 @@ public class Config {
 		dataSource.setPassword("root");
 		return dataSource;
 	}
-	
+
 	@Bean
 	public LocalSessionFactoryBean getSessionFactory() {
 		LocalSessionFactoryBean localSessionFactoryBean = new LocalSessionFactoryBean();
@@ -49,15 +49,15 @@ public class Config {
 		localSessionFactoryBean.setHibernateProperties(hibProperties());
 		return localSessionFactoryBean;
 	}
-	
+
 	public Properties hibProperties() {
 		Properties props = new Properties();
 		props.put("hibernate.show_sql", "true");
 		props.put("hibernate.dialect", "org.hibernate.dialect.MySQL8Dialect");
-		props.put("hibernate.hbm2ddl.auto", "update"); 
+		props.put("hibernate.hbm2ddl.auto", "update");
 		return props;
 	}
-	
+
 	@Bean
 	public HibernateTransactionManager transactionManager(SessionFactory sessionFactory) {
 		HibernateTransactionManager hibernateTransactionManager = new HibernateTransactionManager();
@@ -67,16 +67,16 @@ public class Config {
 
 	@Bean
 	public JavaMailSender mailSender() {
-	    JavaMailSenderImpl sender = new JavaMailSenderImpl();
-	    sender.setHost("smtp.gmail.com");
-	    sender.setPort(587);
-	    sender.setUsername("");
-	    sender.setPassword("");
+		JavaMailSenderImpl sender = new JavaMailSenderImpl();
+		sender.setHost("smtp.gmail.com");
+		sender.setPort(587);
+		sender.setUsername("mahendradasari2003@gmail.com");
+		sender.setPassword("jgqa pozz aifl thpy");
 
-	    Properties props = sender.getJavaMailProperties();
-	    props.put("mail.smtp.auth", "true");
-	    props.put("mail.smtp.starttls.enable", "true");
-	    return sender;
+		Properties props = sender.getJavaMailProperties();
+		props.put("mail.smtp.auth", "true");
+		props.put("mail.smtp.starttls.enable", "true");
+		return sender;
 	}
 
 }

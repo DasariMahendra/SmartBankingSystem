@@ -67,8 +67,9 @@
     	<h1>Bank Admin DashBoard</h1>
         <a class="link-btn" href="${pageContext.request.contextPath}/bank/admin/createbankaccount">Create Bank Account</a>
         <a class="link-btn" href="${pageContext.request.contextPath}/bank/admin/viewallcustomers">View All Customers</a>
-        <a class="link-btn" href="${pageContext.request.contextPath}/bank/admin/manageloans">Loan Requests</a>
         <a class="link-btn" href="${pageContext.request.contextPath}/bank/admin/managecustomers">Manage Customers</a>
+        <a class="link-btn" href="${pageContext.request.contextPath}/bank/loan/manageloans">Manage Loans</a>
+
     </div>
 </body>
 </html>
