@@ -66,10 +66,10 @@
 	<div class="container">
     	<h1>Bank Customer Dashboard</h1>
         <a class="link-btn" href="${pageContext.request.contextPath}/bank/customeraccount/viewbankaccount">View Account</a>
-        <a class="link-btn" href="${pageContext.request.contextPath}/bank/customeraccount/addbalance">Add Amount</a>
-        <a class="link-btn" href="${pageContext.request.contextPath}/bank/customeraccount/transferaccount">Transfer Amount</a>
-        <a class="link-btn" href="${pageContext.request.contextPath}/bank/customeraccount/loanrequest">Apply Loan</a>
-        <a class="link-btn" href="${pageContext.request.contextPath}/bank/customeraccount/loanupdate">View Loans</a>
+        <a class="link-btn" href="${pageContext.request.contextPath}/bank/customeraccount/addamount">Add Amount</a>
+        <a class="link-btn" href="${pageContext.request.contextPath}/bank/customeraccount/transferamount">Transfer Amount</a>
+        <a class="link-btn" href="${pageContext.request.contextPath}/bank/loan/loanrequest">Apply Loan</a>
+        <a class="link-btn" href="${pageContext.request.contextPath}/bank/loan/viewloan">View Loans</a>
     </div>
 </body>
 </html>

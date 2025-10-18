@@ -99,13 +99,13 @@
 
 <div class="form-container">
     <h1>Customer Login</h1>
-	<form action="${pageContext.request.contextPath}/bank/customeraccount/datalogin" method="post">
+	<form action="${pageContext.request.contextPath}/bank/customeraccount/customerlogin" method="post">
 	
 	<label>Account Number: </label>
-	<input type="text" name = "accountNumber" placeholder="Enter account number">
+	<input type="text" name = "accountNumber" placeholder="Enter account number" required>
 	
 	<label>Password: </label>
-	<input type="password" name="accountPassword" placeholder="Enter default password">
+	<input type="password" name="accountPassword" placeholder="Enter default password" required>
 	
 	<input type="submit" value="Login">
 	</form>

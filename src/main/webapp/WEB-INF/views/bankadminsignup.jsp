@@ -108,7 +108,7 @@
         <input type="password" name="adminPassword" placeholder="Enter password" required>
    
 		<label>Confirm Password: </label>
-		<input type="password" name="confirm-password" placeholder="Enter confirm password">
+		<input type="password" name="confirm-password" placeholder="Enter confirm password" required>
 		
 		<input type="submit" value="SignUp">
 		
