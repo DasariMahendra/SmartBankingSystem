@@ -3,13 +3,13 @@
 ### 🚀 Overview
 The **Smart Bank Management System** is a full-stack web application built to simplify online banking operations. It enables customers to manage their accounts, perform fund transfers, and apply for loans, while providing administrators with tools to manage users and monitor transactions efficiently.
 
----
+
 
 ## 💡 Problem Statement
 Traditional banking systems often require customers to visit physical branches for routine operations, leading to inefficiency and poor user experience.  
 This project provides a **secure, user-friendly online banking platform** that enables seamless account management, transactions, and loan processing.
 
----
+
 
 ## ✨ Features
 
@@ -25,7 +25,7 @@ This project provides a **secure, user-friendly online banking platform** that e
 - 👥 **Manage Customers** – View, edit, and manage customer accounts.  
 - 📊 **Generate Reports** – Monthly and annual transaction reports for analytics.  
 
----
+
 
 ## ⚙️ Tech Stack
 
@@ -34,7 +34,7 @@ This project provides a **secure, user-friendly online banking platform** that e
 - **Database:**  MySQL 
 - **Server:**  Apache Tomcat 
 
----
+
 
 ## 🧭 Workflow
 1. **User Registration/Login:**  
@@ -46,7 +46,7 @@ This project provides a **secure, user-friendly online banking platform** that e
 4. **Loan Application & Approval:**  
    Customers apply for loans → Admin reviews and approves/rejects requests.
 
----
+
 
 ## ✅ Expected Outcomes
 - Fully functional **online banking platform** for customers and admins.  
@@ -54,7 +54,7 @@ This project provides a **secure, user-friendly online banking platform** that e
 - Enhanced **financial transparency** and fraud detection via reports.  
 - Centralized **admin dashboard** for managing customer activities.
 
----
+
 
 ## 🧱 Architecture
 - **Spring MVC** for modular and scalable architecture.  
